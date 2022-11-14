@@ -22,7 +22,7 @@ _You got the idea._
 *But note, that it may not contain everything*
 
 - [`SETTINGS`](https://clickhouse.com/docs/en/operations/settings/settings/)
-- [`MergeTree` `SETTINGS](https://clickhouse.com/docs/en/operations/settings/merge-tree-settings/)
+- [`MergeTree` `SETTINGS`](https://clickhouse.com/docs/en/operations/settings/merge-tree-settings/)
 - [Server config directives](https://clickhouse.com/docs/en/operations/server-configuration-parameters/settings/)
 
 ### See also:
