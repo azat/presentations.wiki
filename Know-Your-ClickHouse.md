@@ -28,5 +28,3 @@ _You got the idea._
 ### See also:
 
 - https://kb.altinity.com/altinity-kb-queries-and-syntax/troubleshooting/
-
-![pixel](https://www.googleadservices.com/pagead/conversion/UA-34236898-1/)
