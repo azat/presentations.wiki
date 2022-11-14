@@ -29,4 +29,4 @@ _You got the idea._
 
 - https://kb.altinity.com/altinity-kb-queries-and-syntax/troubleshooting/
 
-![](//www.googleadservices.com/pagead/conversion/UA-34236898-1/)
+![pixel](//www.googleadservices.com/pagead/conversion/UA-34236898-1/)
